@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16
+    container_name: dogsitter-db
+    restart: always
+    ports:
+      - "5435:5432"
+    environment:
+      POSTGRES_DB: dogsitter_db
+      POSTGRES_USER: dogsitter_user
+      POSTGRES_PASSWORD: dogsitter_pass
+    volumes:
+      - dogsitter_pg:/var/lib/postgresql/data
+
+volumes:
+  dogsitter_pg:

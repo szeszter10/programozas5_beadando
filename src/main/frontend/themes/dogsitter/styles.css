@@ -1,0 +1,169 @@
+/* ================================
+   KÁRTYÁK
+   ================================ */
+.ds-card {
+    background: white;
+    border-radius: 18px;
+    padding: 1.25rem 1.5rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* ================================
+   LOGIN / REGISTER
+   ================================ */
+.ds-login-bg {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+            135deg,
+            rgba(30, 136, 229, 0.15),
+            rgba(255,255,255,1)
+    );
+}
+
+.ds-login-card {
+    width: min(920px, 95vw);
+}
+
+/* ===== BRAND SOR ===== */
+.ds-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+.ds-brand img {
+    width: 44px;
+    height: 44px;
+    flex: 0 0 auto;
+}
+
+.ds-brand-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.ds-brand-sub {
+    opacity: 0.7;
+    font-size: 0.95rem;
+}
+
+/* ================================
+   MAIN LAYOUT HEADER
+   ================================ */
+.ds-header {
+    width: 100%;
+    padding: 10px 16px;
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+
+.ds-header-left {
+    gap: 10px;
+}
+
+.ds-logo {
+    width: 34px;
+    height: 34px;
+}
+
+.ds-hello {
+    font-weight: 600;
+}
+
+
+.ds-menu a {
+    text-decoration: none;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 12px;
+    color: var(--lumo-body-text-color);
+}
+
+.ds-menu a:hover {
+    background: rgba(0,0,0,0.06);
+}
+
+
+.ds-logout {
+    font-weight: 600;
+}
+
+/* ================================
+   DOGSITTER
+   ================================ */
+.ds-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.ds-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.ds-grid {
+    width: 100%;
+}
+
+.ds-grid::part(header-cell) {
+    font-weight: 700;
+}
+
+.ds-grid::part(cell) {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.ds-link-button {
+    background: transparent;
+    border: none;
+    padding: 0;
+    font-weight: 700;
+    cursor: pointer;
+    color: var(--lumo-primary-text-color);
+}
+
+.ds-link-button:hover {
+    text-decoration: underline;
+}
+
+.ds-info-block {
+    margin-top: 12px;
+}
+
+.ds-info-row {
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+.ds-bio-block {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(0,0,0,0.08);
+}
+
+.ds-bio-block span:first-child {
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.ds-slot-info {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
